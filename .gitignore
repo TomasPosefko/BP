@@ -1,27 +1,41 @@
-# --- Data (large; redistributing it may violate dataset licenses) ---
+
+# --- Data and datasets ---
 data/
+datasets/
 *.csv
 *.parquet
+*.feather
 *.jsonl
+*.h5
+*.hdf5
+*.npy
+*.npz
 *.zip
+*.tar
 *.tar.gz
+*.7z
+*.rar
 
-# Keep small result tables (comment out if you'd rather not version them)
+# Keep small result tables
 !results/*.csv
+!src/results/*.csv
 
-# --- Models / checkpoints (DistilBERT etc. later) ---
+# --- Models and training outputs ---
 models/
 checkpoints/
-*.pt
-*.pth
-*.bin
-*.safetensors
-*.joblib
-*.pkl
 runs/
 wandb/
 mlruns/
 lightning_logs/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
 
 # --- Python ---
 __pycache__/
@@ -29,8 +43,11 @@ __pycache__/
 .venv/
 venv/
 env/
-.env
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
 
 # --- Jupyter ---
 .ipynb_checkpoints/
@@ -39,8 +56,28 @@ env/
 .cache/
 hf_cache/
 
-# --- OS / editors ---
+# --- Node ---
+node_modules/
+
+# --- Credentials ---
+.env
+.env.*
+*.key
+*.pem
+
+# --- LaTeX ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+
+# --- IDE / OS ---
+.idea/
+.vscode/
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
