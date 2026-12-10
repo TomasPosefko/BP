@@ -1,0 +1,101 @@
+-> spam,váha,-> pravé,váha ,kind,norm,lenmatch
+'and the',8.14,'br',-7.82,word,False,False
+'ve',7.74,'very',-6.87,word,False,False
+'the',7.26,'this is',-4.98,word,False,False
+'my',5.96,'great',-4.94,word,False,False
+'plus',5.8,'good',-4.91,word,False,False
+'lifesaver',5.65,'it is',-4.28,word,False,False
+'without',5.51,'br br',-4.26,word,False,False
+'absolutely',5.1,'will',-3.75,word,False,False
+'game changer',5.03,'this',-3.72,word,False,False
+'changer',4.93,'would',-3.65,word,False,False
+'re',4.89,'nice',-3.6,word,False,False
+'me',4.89,'you',-3.5,word,False,False
+'ensures',4.73,'well',-3.14,word,False,False
+'design',4.68,'of the',-2.98,word,False,False
+'thrilled',4.64,'these are',-2.94,word,False,False
+'incredibly',4.59,'they are',-2.86,word,False,False
+'fantastic',4.56,'because',-2.86,word,False,False
+'been',4.54,'have',-2.74,word,False,False
+'experience',4.27,'works',-2.68,word,False,False
+'skeptical',3.93,'videoid',-2.67,word,False,False
+'new',3.81,'cute',-2.65,word,False,False
+'an',3.74,'be',-2.65,word,False,False
+'appreciate',3.68,'pretty',-2.63,word,False,False
+'feature',3.66,'for the',-2.57,word,False,False
+'for any',3.65,'it has',-2.56,word,False,False
+'and the',5.82,'very',-5.88,word,True,True
+'ve',4.59,'great',-4.17,word,True,True
+'game',4.44,'this is',-4.07,word,True,True
+'app',4.17,'good',-3.78,word,True,True
+'plus',4.01,'this',-3.58,word,True,True
+'lifesaver',3.93,'you',-3.54,word,True,True
+'me',3.88,'it is',-3.49,word,True,True
+'my',3.7,'will',-3.23,word,True,True
+'been',3.59,'nice',-3.19,word,True,True
+'without',3.57,'would',-3.12,word,True,True
+'absolutely',3.3,'these',-3.02,word,True,True
+'game changer',3.28,'well',-2.92,word,True,True
+'changer',3.23,'have',-2.9,word,True,True
+'re',3.1,'they are',-2.82,word,True,True
+'thrilled',3.1,'be',-2.76,word,True,True
+'design',3.09,'it',-2.66,word,True,True
+'incredibly',3.02,'of the',-2.52,word,True,True
+'ensures',2.85,'really',-2.47,word,True,True
+'fantastic',2.84,'so',-2.45,word,True,True
+'new',2.75,'because',-2.4,word,True,True
+'feature',2.68,'cute',-2.39,word,True,True
+'skeptical',2.68,'he',-2.32,word,True,True
+'for any',2.67,'we',-2.29,word,True,True
+'expectations',2.66,'videoid',-2.27,word,True,True
+'must',2.52,'these are',-2.26,word,True,True
+' - ',6.27,'br ',-3.63,char,False,False
+""" i'""",3.23,' />',-3.63,char,False,False
+' my',3.05,'<br ',-3.63,char,False,False
+' my ',2.79,'<br',-3.63,char,False,False
+' me ',2.77,' very',-3.33,char,False,False
+'my ',2.68,' ver',-3.2,char,False,False
+'s! ',2.62,' ve',-3.11,char,False,False
+"""'ve""",2.55,' it ',-3.09,char,False,False
+"""'ve """,2.55,'it ',-2.69,char,False,False
+' me',2.52,'use ',-2.43,char,False,False
+'ing',2.51,'ou ',-2.42,char,False,False
+'ing ',2.5,'you ',-2.42,char,False,False
+' en',2.46,' you ',-2.4,char,False,False
+' the ',2.44,'.<b',-2.39,char,False,False
+"'plus,'",2.42,'.<br ',-2.39,char,False,False
+'st-',2.41,'.<br',-2.39,char,False,False
+'the ',2.39,'you',-2.36,char,False,False
+'e! ',2.37,' you',-2.36,char,False,False
+"'lus, '",2.37,'very ',-2.26,char,False,False
+"'lus,'",2.36,' have',-2.25,char,False,False
+'eli',2.35,' yo',-2.23,char,False,False
+'ng ',2.35,'ery ',-2.15,char,False,False
+""" i'v""",2.33,' thi',-2.13,char,False,False
+""" i've""",2.33,'ll ',-2.12,char,False,False
+'t! ',2.33,'><br',-2.09,char,False,False
+' - ',5.07,' it ',-2.84,char,True,True
+""" i'""",2.03,' very',-2.58,char,True,True
+'gam',1.99,'it ',-2.55,char,True,True
+' gam',1.96,' ver',-2.4,char,True,True
+' me ',1.83,' ve',-2.33,char,True,True
+' my',1.81,'ll ',-2.12,char,True,True
+'game',1.81,' you',-2.05,char,True,True
+' en',1.8,'you',-2.04,char,True,True
+"""'ve """,1.78,' thi',-1.97,char,True,True
+"""'ve""",1.78,' yo',-1.95,char,True,True
+' game',1.78,'ou ',-1.87,char,True,True
+' my ',1.75,'you ',-1.87,char,True,True
+"""'s """,1.75,' you ',-1.86,char,True,True
+' app',1.74,'very ',-1.84,char,True,True
+'my ',1.73,'his',-1.84,char,True,True
+'st-',1.73,'ery ',-1.77,char,True,True
+' ap',1.71,'thi',-1.75,char,True,True
+"""i've """,1.71,' i ',-1.75,char,True,True
+"""i'v""",1.71,'his ',-1.72,char,True,True
+"""i've""",1.71,' have',-1.7,char,True,True
+' me',1.7,' this',-1.69,char,True,True
+""" i'v""",1.69,'this',-1.69,char,True,True
+""" i've""",1.69,'t. ',-1.67,char,True,True
+'e! ',1.69,' go',-1.67,char,True,True
+"'us,'",1.65,' it',-1.62,char,True,True
