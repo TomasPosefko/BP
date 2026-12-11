@@ -7,12 +7,12 @@ and logistic regression.
 
 | Notebook | Description |
 |---|---|
-| 01_data_explore.ipynb | Dataset exploration |
-| 02_artifact_analysis.ipynb | Dataset artifact analysis |
-| 03_split_baseline.ipynb | Data splitting and baseline classification |
-| 04_generalization.ipynb | Generalization to unseen generators |
-| 05_ablation.ipynb | Ablation and review length analysis |
-| 06_error_analysis.ipynb | Feature and error analysis |
+| [01_data_explore](01_data_explore.ipynb) | Dataset exploration |
+| [02_artifact_analysis](02_artifact_analysis.ipynb) | Dataset artifact analysis |
+| [03_split_baseline](03_split_baseline.ipynb) | Data splitting and baseline classification |
+| [04_generalization](04_generalization.ipynb) | Generalization to unseen generators |
+| [05_ablation](05_ablation.ipynb) | Ablation and review length analysis |
+| [06_error_analysis](06_error_analysis.ipynb) | Feature and error analysis |
 
 ## Utility modules
 

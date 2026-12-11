@@ -1,7 +1,7 @@
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-SRC = BASE.parents[2]
+SRC = BASE.parents[1]
 
 DATA = SRC / "data/FraudSquad-Data/Amazon"
 RESULTS = SRC / "results"

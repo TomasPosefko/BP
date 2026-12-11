@@ -68,11 +68,19 @@ requirements.txt              Python dependencies
 
 | Notebook | Description |
 |---|---|
-| `data_explore.ipynb` | Dataset exploration: shapes, rating distribution, text length, duplicates, missing values, product/user overlap |
-| `split_baseline.ipynb` | Cleaning, metadata artifact check, product-level train/val/test split, TF-IDF + logistic regression baseline, generator × generator evaluation |
-| `baseline_check.ipynb` | Multi-seed evaluation, leave-one-generator-out, validation-based threshold, ablation (text normalization, length matching, word vs. char n-grams), top features, false positive/negative analysis |
+| `01_data_explore.ipynb` | Dataset exploration, duplicates and text overlap |
+| `02_artifact_analysis.ipynb` | Metadata, emoji, punctuation, HTML and length artifacts |
+| `03_split_baseline.ipynb` | Product-level splitting and baseline classification |
+| `04_generalization.ipynb` | Multi-seed evaluation and leave-one-generator-out |
+| `05_ablation.ipynb` | Text normalization, length filtering, word and character n-grams, length-only classification |
+| `06_error_analysis.ipynb` | Feature coefficients, false positives and false negatives |
 
-Model input is review text only. Metadata columns are excluded because they leak the label.
+Shared configuration, data processing and model evaluation
+functions are provided in `config.py`, `data_utils.py`
+and `model_utils.py`.
+
+Model input is review text only. Metadata columns are excluded
+due to their strong association with the target label.
 
 ### FRD (`notebooks/FRD/`)
 
@@ -105,8 +113,14 @@ The linked reports cover unseen-generator tests for FraudSquad and held-out cate
 
 | File | Notebook |
 |---|---|
-| `baseline_tfidf_lr.csv` | FraudSquad `split_baseline.ipynb` |
-| `baseline_02b.csv` | FraudSquad `baseline_check.ipynb` |
+| `fraudsquad_baseline_tfidf_lr.csv` | FraudSquad `03_split_baseline.ipynb` |
+| `fraudsquad_generalization.csv` | FraudSquad `04_generalization.ipynb` |
+| `fraudsquad_ablation.csv` | FraudSquad `05_ablation.ipynb` |
+| `fraudsquad_length_analysis.csv` | FraudSquad `05_ablation.ipynb` |
+| `fraudsquad_top_features.csv` | FraudSquad `06_error_analysis.ipynb` |
+| `fraudsquad_errors.csv` | FraudSquad `06_error_analysis.ipynb` |
+| `fraudsquad_repeated_fp.csv` | FraudSquad `06_error_analysis.ipynb` |
+| `fraudsquad_error_summary.csv` | FraudSquad `06_error_analysis.ipynb` |
 | `frd_baseline.csv` | FRD `split_baseline.ipynb` |
 | `frd_baseline_02b.csv` | FRD `baseline_check.ipynb` |
 | [`flowerly_baseline.csv`](results/flowerly_baseline.csv) | [Flowerly `basic_split_baseline.ipynb`](notebooks/Flowerly/basic_split_baseline.ipynb) |
